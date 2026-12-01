@@ -1,161 +1,378 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#100e0d">
-<meta name="description" content="Rafael de Oliveira, desenvolvedor Full Stack. Código, sistemas e histórias que merecem ser descobertas.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#100e0d" />
+    <meta
+      name="description"
+      content="Rafael de Oliveira, desenvolvedor Full Stack. Código, sistemas e histórias que merecem ser descobertas."
+    />
 
-<title>Rafael de Oliveira | Desenvolvedor Full Stack</title>
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
-<script src="./script.js" defer></script>
-</head>
-<body>
-   
-<nav>
-  <a class="brand" href="#inicio">RAFESS<span>.</span></a>
-  <div class="navlinks"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
-</nav>
-<header class="hero" id="inicio">
+    <title>Rafael de Oliveira | Desenvolvedor Full Stack</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"
+      defer
+    ></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a class="brand" href="#inicio">RAFESS<span>.</span></a>
+      <div class="navlinks">
+        <a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a
+        ><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+      </div>
+    </nav>
+    <header class="hero" id="inicio">
+      <div class="forest">
+        <div class="forest-layer forest-back"></div>
+        <div class="forest-layer forest-middle"></div>
+        <div class="forest-layer forest-front"></div>
+      </div>
+      <div class="curtains">
+        <div class="curtain curtain-left"></div>
+        <div class="curtain curtain-right"></div>
+      </div>
+      <div class="hero-content">
+        <div class="eyebrow mono">Desenvolvedor Full Stack · Brasil</div>
+        <h1>A verdade está<br />nos <em>detalhes.</em></h1>
+        <p class="intro">
+          Eu sou Rafael, desenvolvedor Full Stack. Transformo problemas reais em
+          aplicações úteis, conectando boas decisões de engenharia a
+          experiências que fazem sentido para quem usa.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos">Explorar projetos</a
+          ><a
+            class="btn"
+            href="https://www.linkedin.com/in/rafess/"
+            target="_blank"
+            rel="noreferrer"
+            >Vamos conversar ↗</a
+          >
+        </div>
+      </div>
+      <div class="scroll">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          color="#c49b62"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M7.75735 5.63605L6.34314 7.05026L12 12.7071L17.6569 7.05029L16.2427 5.63608L12 9.87872L7.75735 5.63605Z"
+            fill="currentColor"
+          />
+          <path
+            d="M6.34314 12.7071L7.75735 11.2929L12 15.5356L16.2427 11.2929L17.6569 12.7071L12 18.364L6.34314 12.7071Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div class="coordinates">
+        <span class="mono">Registro nº 001</span><strong>Além do Código</strong>
+      </div>
+    </header>
 
+    <section class="about" id="sobre">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="mono">01 / Quem está por trás da tela?</div>
+          <h2>Prazer, Rafael.</h2>
+        </div>
+        <p class="section-note">
+          "This is, excuse me, a damn fine stack of technologies!". <br />
+          React, TypeScript, Node.js... e uma pitada de curiosidade.
+        </p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy" data-reveal>
+          <p>
+            Sou desenvolvedor Full Stack com experiência profissional em
+            <strong>React, TypeScript, Node.js, Prisma e MySQL</strong>,
+            trabalhando na construção e evolução de aplicações usadas no dia a
+            dia de operações reais.
+          </p>
+          <p>
+            Minha trajetória começou no frontend e cresceu para o backend. Hoje,
+            gosto de entender o sistema por inteiro: da interface e experiência
+            de uso às regras de negócio, APIs e persistência de dados.
+          </p>
+          <p>
+            Acredito em código legível, colaboração e decisões técnicas que
+            resolvem problemas concretos, não apenas os que ficam bonitos no
+            quadro.
+          </p>
+        </div>
+        <div class="facts">
+          <div class="fact" data-reveal>
+            <span>Atuação</span><span>Full Stack</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Frontend</span><span>React · TypeScript · Next.js</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Backend</span><span>Node.js · Express · Prisma</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Dados</span><span>MySQL · MongoDB · SQLServer</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Ferramentas & Engenharia de Software</span
+            ><span>Git · Github · Docker · Jest · CI/CD</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Em evolução</span
+            ><span>Full Stack Open · Engenharia de software</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Em evolução</span
+            ><span>Curso.dev/web · Desenvolvimento web</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span>Em evolução</span
+            ><span>Curso.dev/IA · Inteligência artificial</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- https://dash.wedrop.com.br/login -->
+    <section class="projects" id="projetos">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="mono">02 / Arquivo de casos</div>
+          <h2>Trabalhos &amp; experimentos.</h2>
+        </div>
+        <p class="section-note">
+          Uma coleção de coisas estranhas e interessantes. <br />
+          Sempre aprendendo. Sempre questionando. Nunca totalmente acomodado.
+        </p>
+      </div>
+      <div class="project-grid">
+        <a
+          href="https://bipei.cloudprime.cloud/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-div"
+          ><article class="project" data-mark="01">
+            <div class="project-top">
+              <span class="mono">Experiência profissional</span
+              ><span class="mono">CASE 001</span>
+            </div>
+            <h3>Warehouse Management System</h3>
+            <p>
+              Evolução de um WMS utilizado por mais de 2.000 pessoas, cobrindo
+              estoque, pedidos, picking, packing, triagem e devoluções. Atuação
+              em frontend, APIs e regras de negócio.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span><span class="tag">TypeScript</span
+              ><span class="tag">Node.js</span><span class="tag">Prisma</span
+              ><span class="tag">MySQL</span>
+            </div>
+          </article></a
+        >
+        <a
+          href="https://dash.wedrop.com.br/login"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-div"
+          ><article class="project" data-mark="02">
+            <div class="project-top">
+              <span class="mono">Experiência profissional</span
+              ><span class="mono">CASE 002</span>
+            </div>
+            <h3>Wedrop - Dropshipping System</h3>
+            <p>
+              Desenvolvimento e manutenção de aplicações de e-commerce e
+              dropshipping, com foco em gestão de produtos, processamento de
+              pedidos e integração com serviços externos. Atuação em frontend,
+              APIs e regras de negócio.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span><span class="tag">TypeScript</span
+              ><span class="tag">Node.js</span><span class="tag">Prisma</span
+              ><span class="tag">MySQL</span>
+            </div>
+          </article></a
+        >
+        <a
+          href="https://game-journal-git-main-rafael-de-oliveiras-projects.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-div"
+        >
+          <article class="project" data-mark="03">
+            <div class="project-top">
+              <span class="mono">Projeto pessoal</span
+              ><span class="mono">CASE 003</span>
+            </div>
+            <h3>GameJournal</h3>
+            <p>
+              Uma estante digital para registrar jogos, acompanhar experiências
+              e construir um diário pessoal de jogador. Projeto de estudo com
+              catálogo externo e persistência própria.
+            </p>
+            <div class="tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Prisma</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">RAWG API</span>
+            </div>
+          </article></a
+        >
+        <a
+          href="https://github.com/Rafess/payment-api"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-div"
+        >
+          <article class="project" data-mark="04">
+            <div class="project-top">
+              <span class="mono">Projeto de estudo</span
+              ><span class="mono">CASE 004</span>
+            </div>
+            <h3>Payment API</h3>
+            <p>
+              API de pagamentos construída para praticar fundamentos de backend
+              financeiro, com validações, persistência e idempotência para
+              evitar operações duplicadas.
+            </p>
+            <div class="tags">
+              <span class="tag">Node.js</span><span class="tag">Express</span
+              ><span class="tag">TypeScript</span
+              ><span class="tag">Prisma</span>
+            </div>
+          </article></a
+        >
+        <a
+          href="https://waiter-app-sage.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-div"
+        >
+          <article class="project" data-mark="05">
+            <div class="project-top">
+              <span class="mono">Produto desenvolvido</span
+              ><span class="mono">CASE 005</span>
+            </div>
+            <h3>Waiter App</h3>
+            <p>
+              Aplicação para gestão de comandas de restaurante, com comunicação
+              em tempo real e interfaces web e mobile para aproximar salão e
+              operação.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span><span class="tag">React Native</span
+              ><span class="tag">Node.js</span
+              ><span class="tag">Socket.IO</span>
+            </div>
+          </article></a
+        >
+      </div>
+    </section>
 
-  <div class="forest">
-     <div class="forest-layer forest-back"></div>
-    <div class="forest-layer forest-middle"></div>
-    <div class="forest-layer forest-front"></div>
-   
-  </div>
-   <div class="curtains">
-      <div class="curtain curtain-left"></div>
-      <div class="curtain curtain-right"></div>
-    </div>
-  <div class="hero-content">
-    <div class="eyebrow mono">Desenvolvedor Full Stack · Brasil</div>
-    <h1>A verdade está<br>nos <em>detalhes.</em></h1>
-    <p class="intro">Eu sou Rafael, desenvolvedor Full Stack. Transformo problemas reais em aplicações úteis, conectando boas decisões de engenharia a experiências que fazem sentido para quem usa.</p>
-    <div class="actions"><a class="btn primary" href="#projetos">Explorar projetos</a><a class="btn" href="https://www.linkedin.com/in/rafess/" target="_blank" rel="noreferrer">Vamos conversar ↗</a></div>
-  </div>
-  <div class="scroll">
-    <svg
-    
-      viewBox="0 0 24 24"
-      fill="none"
-      color="#c49b62"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-  <path
-    d="M7.75735 5.63605L6.34314 7.05026L12 12.7071L17.6569 7.05029L16.2427 5.63608L12 9.87872L7.75735 5.63605Z"
-    fill="currentColor"
-  />
-  <path
-    d="M6.34314 12.7071L7.75735 11.2929L12 15.5356L16.2427 11.2929L17.6569 12.7071L12 18.364L6.34314 12.7071Z"
-    fill="currentColor"
-  />
-</svg>
-  </div>
-  <div class="coordinates"><span class="mono">Registro nº 001</span><strong>Além do Código</strong></div>
-</header>
-
-<section class="about" id="sobre">
-  <div class="section-head" data-reveal><div><div class="mono">01 / Quem está por trás da tela?</div><h2>Prazer, Rafael.</h2>
-  </div>
-    <p class="section-note">"This is, excuse me, a damn fine stack of technologies!". <br/> React, TypeScript, Node.js... e uma pitada de curiosidade.</p>
-  </div>
-  <div class="about-grid">
-    <div class="about-copy" data-reveal>
-      <p>Sou desenvolvedor Full Stack com experiência profissional em <strong>React, TypeScript, Node.js, Prisma e MySQL</strong>, trabalhando na construção e evolução de aplicações usadas no dia a dia de operações reais.</p>
-      <p>Minha trajetória começou no frontend e cresceu para o backend. Hoje, gosto de entender o sistema por inteiro: da interface e experiência de uso às regras de negócio, APIs e persistência de dados.</p>
-      <p>Acredito em código legível, colaboração e decisões técnicas que resolvem problemas concretos, não apenas os que ficam bonitos no quadro.</p>
-    </div>
-    <div class="facts" >
-      <div class="fact" data-reveal><span>Atuação</span><span>Full Stack</span></div>
-      <div class="fact" data-reveal><span>Frontend</span><span>React · TypeScript · Next.js</span></div>
-      <div class="fact" data-reveal><span>Backend</span><span>Node.js · Express · Prisma</span></div>
-      <div class="fact" data-reveal><span>Dados</span><span>MySQL · MongoDB · SQLServer</span></div>
-      <div class="fact" data-reveal><span>Ferramentas & Engenharia de Software</span><span>Git · Github · Docker · Jest · CI/CD</span></div>
-      <div class="fact" data-reveal><span>Em evolução</span><span>Full Stack Open · Engenharia de software</span></div>
-      <div class="fact" data-reveal><span>Em evolução</span><span>Curso.dev/web · Desenvolvimento web</span></div>
-      <div class="fact" data-reveal><span>Em evolução</span><span>Curso.dev/IA · Inteligência artificial</span></div>
-    </div>
-  </div>
-</section>
-<!-- https://dash.wedrop.com.br/login -->
-<section class="projects" id="projetos" >
-  <div class="section-head" data-reveal><div><div class="mono">02 / Arquivo de casos</div><h2>Trabalhos &amp; experimentos.</h2></div><p class="section-note">Uma coleção de coisas estranhas e interessantes. <br/> Sempre aprendendo. Sempre questionando. Nunca totalmente acomodado.</p></div>
-  <div class="project-grid" >
-       
-   <a href="https://bipei.cloudprime.cloud/" target="_blank" rel="noopener noreferrer" class="link-div"><article  class="project" data-mark="01"><div class="project-top"><span class="mono">Experiência profissional</span><span class="mono">CASE 001</span></div><h3>Warehouse Management System</h3><p>Evolução de um WMS utilizado por mais de 2.000 pessoas, cobrindo estoque, pedidos, picking, packing, triagem e devoluções. Atuação em frontend, APIs e regras de negócio.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Prisma</span><span class="tag">MySQL</span></div></article></a> 
-   <a href="https://dash.wedrop.com.br/login" target="_blank" rel="noopener noreferrer" class="link-div"><article  class="project" data-mark="02"><div class="project-top"><span class="mono">Experiência profissional</span><span class="mono">CASE 002</span></div><h3>Wedrop - Dropshipping System</h3><p>Desenvolvimento e manutenção de aplicações de e-commerce e dropshipping, com foco em gestão de produtos, processamento de pedidos e integração com serviços externos. Atuação em frontend, APIs e regras de negócio.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Prisma</span><span class="tag">MySQL</span></div></article></a> 
-   <a href="https://github.com/Rafess/game-journal" target="_blank" rel="noopener noreferrer" class="link-div">  <article class="project" data-mark="03"><div class="project-top"><span class="mono">Projeto pessoal</span><span class="mono">CASE 003</span></div><h3>GameJournal</h3><p>Uma estante digital para registrar jogos, acompanhar experiências e construir um diário pessoal de jogador. Projeto de estudo com catálogo externo e persistência própria.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">MySQL</span><span class="tag">RAWG API</span></div></article></a> 
-    <a href="https://github.com/Rafess/payment-api" target="_blank" rel="noopener noreferrer" class="link-div"> <article class="project" data-mark="04"><div class="project-top"><span class="mono">Projeto de estudo</span><span class="mono">CASE 004</span></div><h3>Payment API</h3><p>API de pagamentos construída para praticar fundamentos de backend financeiro, com validações, persistência e idempotência para evitar operações duplicadas.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">TypeScript</span><span class="tag">Prisma</span></div></article></a> 
-    <a href="https://waiter-app-sage.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-div"> <article class="project" data-mark="05"><div class="project-top"><span class="mono">Produto desenvolvido</span><span class="mono">CASE 005</span></div><h3>Waiter App</h3><p>Aplicação para gestão de comandas de restaurante, com comunicação em tempo real e interfaces web e mobile para aproximar salão e operação.</p><div class="tags"><span class="tag">React</span><span class="tag">React Native</span><span class="tag">Node.js</span><span class="tag">Socket.IO</span></div></article></a> 
-  </div>
-</section>
-
-<section class="experience" id="experiencia">
-
-  <div class="section-head">
-    <svg class="thread-layer" aria-hidden="true"></svg>
-    <div>
-      <div class="mono" data-reveal>03 / Anteriormente no caso...</div>
-      <h2>Experiências.</h2>
-    </div>
-    <p class="section-note">Um registro de lugares, projetos e aprendizados ao longo do caminho.</p>
-  </div>
-  <div class="experience-row pin-left">
-            <span class="case-pin"></span>
-    <div class="experience-date" data-reveal>2023 — 2026</div>
-  <div>
-    <h3>Desenvolvedor Full Stack · WeDrop</h3>
-    <p>
-      Atuação no desenvolvimento e evolução de aplicações de e-commerce e sistemas internos, inicialmente com foco na reconstrução do WeDrop 2.0 utilizando React e TypeScript, desenvolvendo interfaces, integrações com APIs, hooks reutilizáveis e melhorias de performance, como otimização de carregamento e paginação.
-      Posteriormente, atuei como principal desenvolvedor do WMS da empresa, assumindo responsabilidades no desenvolvimento full stack com React, TypeScript, Node.js, Express, PrismaORM e MySQL. Desenvolvi APIs REST, regras de negócio, modelagem e evolução do banco de dados, além de funcionalidades como picking reverso, comunicação em tempo real com Socket.IO nos fluxos de picking e packing, seleção em massa e filtros e ordenação dinâmicos em tabelas. Sempre colaborando em decisões técnicas e code reviews.
-    </p>
-  </div>
-</div>
-<div class="experience-row pin-right">
+    <section class="experience" id="experiencia">
+      <div class="section-head">
+        <svg class="thread-layer" aria-hidden="true"></svg>
+        <div>
+          <div class="mono" data-reveal>03 / Anteriormente no caso...</div>
+          <h2>Experiências.</h2>
+        </div>
+        <p class="section-note">
+          Um registro de lugares, projetos e aprendizados ao longo do caminho.
+        </p>
+      </div>
+      <div class="experience-row pin-left">
+        <span class="case-pin"></span>
+        <div class="experience-date" data-reveal>2023 — 2026</div>
+        <div>
+          <h3>Desenvolvedor Full Stack · WeDrop</h3>
+          <p>
+            Atuação no desenvolvimento e evolução de aplicações de e-commerce e
+            sistemas internos, inicialmente com foco na reconstrução do WeDrop
+            2.0 utilizando React e TypeScript, desenvolvendo interfaces,
+            integrações com APIs, hooks reutilizáveis e melhorias de
+            performance, como otimização de carregamento e paginação.
+            Posteriormente, atuei como principal desenvolvedor do WMS da
+            empresa, assumindo responsabilidades no desenvolvimento full stack
+            com React, TypeScript, Node.js, Express, PrismaORM e MySQL.
+            Desenvolvi APIs REST, regras de negócio, modelagem e evolução do
+            banco de dados, além de funcionalidades como picking reverso,
+            comunicação em tempo real com Socket.IO nos fluxos de picking e
+            packing, seleção em massa e filtros e ordenação dinâmicos em
+            tabelas. Sempre colaborando em decisões técnicas e code reviews.
+          </p>
+        </div>
+      </div>
+      <div class="experience-row pin-right">
         <span class="case-pin"></span>
 
-  <div class="experience-date" data-reveal>2022</div>
-  <div>
-    <h3>Desenvolvedor Full Stack · Infortronics</h3>
-    <p>Início da trajetória profissional em desenvolvimento full stack. 
-      <br/> 
-      Desenvolvimento de aplicações web utilizando JavaScript, HTML e CSS, além de softwares para sistemas Microsoft voltados ao monitoramento de radares de velocidade e semáforos inteligentes. Atuação com C# e .NET, integração com APIs de geolocalização para rastreamento de ônibus, programação de dispositivos RFID e gerenciamento de bancos de dados SQL Server.
-    </p>
-  </div>
-</div>
-</section>
+        <div class="experience-date" data-reveal>2022</div>
+        <div>
+          <h3>Desenvolvedor Full Stack · Infortronics</h3>
+          <p>
+            Início da trajetória profissional em desenvolvimento full stack.
+            <br />
+            Desenvolvimento de aplicações web utilizando JavaScript, HTML e CSS,
+            além de softwares para sistemas Microsoft voltados ao monitoramento
+            de radares de velocidade e semáforos inteligentes. Atuação com C# e
+            .NET, integração com APIs de geolocalização para rastreamento de
+            ônibus, programação de dispositivos RFID e gerenciamento de bancos
+            de dados SQL Server.
+          </p>
+        </div>
+      </div>
+    </section>
 
-<section class="contact" id="contato">
-<div class="mono" data-reveal>04 / Trasmissão Final</div>
-  <h2 data-reveal>Tem alguém aí?</h2>
-  <p data-reveal>Talvez nossos caminhos estejam prestes a se cruzar.</p>
-  <div class="contact-content" data-reveal>
-  <div class="contact-links">
-    <a href="https://www.linkedin.com/in/rafess/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-    <a href="https://github.com/Rafess" target="_blank" rel="noreferrer">GitHub ↗</a>
-  </div>
-  <img src="./assets/horse/horse.gif" alt="GIF Cavalo Branco Twin peaks" class="horse-gif" >
-  </div>
-</section>
-<footer class="black-lodge-footer">
-<div class="footer-floor">
-    <div class="footer-floor-content">
-  <span >© 2026 Rafael de Oliveira</span>
-  <span >
-    Em meio à escuridão de problemas desconhecidos, 
-    a curiosidade anseia por encontrar uma solução.
-  </span>
-  </div>
-   </div>
-</footer>
-
-</body>
+    <section class="contact" id="contato">
+      <div class="mono" data-reveal>04 / Trasmissão Final</div>
+      <h2 data-reveal>Tem alguém aí?</h2>
+      <p data-reveal>Talvez nossos caminhos estejam prestes a se cruzar.</p>
+      <div class="contact-content" data-reveal>
+        <div class="contact-links">
+          <a
+            href="https://www.linkedin.com/in/rafess/"
+            target="_blank"
+            rel="noreferrer"
+            >LinkedIn ↗</a
+          >
+          <a href="https://github.com/Rafess" target="_blank" rel="noreferrer"
+            >GitHub ↗</a
+          >
+        </div>
+        <img
+          src="./assets/horse/horse.gif"
+          alt="GIF Cavalo Branco Twin peaks"
+          class="horse-gif"
+        />
+      </div>
+    </section>
+    <footer class="black-lodge-footer">
+      <div class="footer-floor">
+        <div class="footer-floor-content">
+          <span>© 2026 Rafael de Oliveira</span>
+          <span>
+            Em meio à escuridão de problemas desconhecidos, a curiosidade anseia
+            por encontrar uma solução.
+          </span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
